@@ -18,6 +18,7 @@ pveupgrade
 
 # Install essential utilities
 apt install -y curl wget git vim nano htop tmux sudo openssh-client openssh-server
+# apt install sudo -y
 
 # Install build tools (optional, for compiling)
 apt install -y build-essential linux-headers-$(uname -r)
